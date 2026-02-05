@@ -72,6 +72,7 @@ A curated list of Microservice Architecture related principles and technologies.
 - [OpenWhisk](https://github.com/apache/openwhisk) - Serverless, open source cloud platform that executes functions in response to events at any scale.
 - [Pulumi](https://pulumi.io/) - SDK for cloud native infrastructure as code. Use your favorite language to preview and manage updates to your apps and infrastructure, and continuously deploy to any cloud (no YAML required).
 - [Triton](https://github.com/joyent/triton) - Open-source cloud management platform that delivers next generation, container-based, service-oriented infrastructure across one or more data centers.
+- [HyperAgency](https://github.com/vuics/h9y) - Serverless agentic AI operating system (h9y.ai) with microservice architecture for deploying AI agents and omni-channel bridges. Open-source, self-hosted/cloud, decentralized, extensible.
 
 ## Frameworks / Runtimes
 
